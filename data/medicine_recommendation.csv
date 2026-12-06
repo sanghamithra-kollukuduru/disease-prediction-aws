@@ -1,0 +1,43 @@
+Disease,Medicine,Dosage,Type
+Drug Reaction,"Cetirizine, Hydrocortisone cream",Cetirizine 10mg once daily,Antihistamine / Corticosteroid
+Malaria,"Chloroquine, Artemisinin",Chloroquine 500mg weekly,Antimalarial
+Allergy,"Cetirizine, Loratadine",Cetirizine 10mg once daily,Antihistamine
+Hypothyroidism,Levothyroxine,25-50mcg once daily morning,Thyroid hormone
+Psoriasis,"Methotrexate, Topical corticosteroids",Methotrexate 7.5mg weekly,Immunosuppressant
+GERD,"Omeprazole, Ranitidine",Omeprazole 20mg before meals,Proton pump inhibitor
+Chronic cholestasis,"Ursodeoxycholic acid, Cholestyramine",Ursodeoxycholic acid 13-15mg/kg/day,Bile acid
+hepatitis A,"Supportive care, Paracetamol",Paracetamol 500mg as needed,Analgesic
+Osteoarthritis,"Ibuprofen, Paracetamol, Glucosamine",Ibuprofen 400mg three times daily,NSAID
+arthritis,"Ibuprofen, Naproxen, Methotrexate",Ibuprofen 400mg three times daily,NSAID / DMARD
+(vertigo) Paroymsal  Positional Vertigo,"Meclizine, Dimenhydrinate",Meclizine 25mg three times daily,Antivertigo
+Hypoglycemia,"Glucose tablets, Glucagon injection",15g fast-acting glucose immediately,Glucose supplement
+Acne,"Benzoyl peroxide, Clindamycin, Tretinoin",Benzoyl peroxide 2.5% topical daily,Topical antibiotic
+Diabetes,"Metformin, Insulin, Glipizide",Metformin 500mg twice daily with meals,Antidiabetic
+Impetigo,"Mupirocin cream, Amoxicillin",Mupirocin 2% cream three times daily,Topical antibiotic
+Hypertension,"Amlodipine, Lisinopril, Losartan",Amlodipine 5mg once daily,Calcium channel blocker
+Peptic ulcer diseae,"Omeprazole, Amoxicillin, Clarithromycin",Omeprazole 20mg twice daily,Proton pump inhibitor
+Dimorphic hemmorhoids(piles),"Hydrocortisone suppository, Senna",Hydrocortisone 25mg twice daily,Corticosteroid
+Common Cold,"Paracetamol, Vitamin C, Pseudoephedrine",Paracetamol 500mg every 6 hours,Analgesic / Decongestant
+Chicken pox,"Acyclovir, Calamine lotion, Paracetamol",Acyclovir 800mg five times daily,Antiviral
+Cervical spondylosis,"Ibuprofen, Diclofenac, Physiotherapy",Ibuprofen 400mg three times daily,NSAID
+Hyperthyroidism,"Methimazole, Propranolol",Methimazole 10-30mg daily,Antithyroid
+Urinary tract infection,"Trimethoprim, Nitrofurantoin, Ciprofloxacin",Trimethoprim 200mg twice daily,Antibiotic
+Varicose veins,"Compression stockings, Sclerotherapy",Wear compression stockings daily,Compression therapy
+AIDS,"Antiretroviral therapy (ART), Tenofovir",ART as prescribed by doctor,Antiretroviral
+Paralysis (brain hemorrhage),"Aspirin, Clopidogrel, Physiotherapy",Aspirin 75mg once daily,Antiplatelet
+Typhoid,"Ciprofloxacin, Azithromycin, Ceftriaxone",Ciprofloxacin 500mg twice daily,Antibiotic
+Hepatitis B,"Tenofovir, Entecavir, Interferon",Tenofovir 300mg once daily,Antiviral
+Fungal infection,"Clotrimazole, Fluconazole, Terbinafine",Fluconazole 150mg single dose,Antifungal
+Hepatitis C,"Sofosbuvir, Ribavirin, Daclatasvir",Sofosbuvir 400mg once daily,Antiviral
+Migraine,"Sumatriptan, Ibuprofen, Topiramate",Sumatriptan 50mg at onset,Triptan / NSAID
+Bronchial Asthma,"Salbutamol inhaler, Budesonide, Montelukast",Salbutamol 2 puffs as needed,Bronchodilator
+Alcoholic hepatitis,"Prednisolone, Pentoxifylline, Vitamin B",Prednisolone 40mg once daily,Corticosteroid
+Jaundice,"Ursodeoxycholic acid, Vitamin K, Liv 52",Ursodeoxycholic acid 300mg twice daily,Hepatoprotective
+Hepatitis E,"Supportive care, Ribavirin if severe",Ribavirin 400mg twice daily if severe,Antiviral
+Dengue,"Paracetamol, IV fluids, Platelet transfusion",Paracetamol 500mg every 6 hours,Analgesic
+Hepatitis D,Pegylated interferon alpha,As prescribed by specialist,Antiviral
+Heart attack,"Aspirin, Nitroglycerin, Clopidogrel",Aspirin 300mg immediately,Antiplatelet
+Pneumonia,"Amoxicillin, Azithromycin, Doxycycline",Amoxicillin 500mg three times daily,Antibiotic
+Arthritis,"Ibuprofen, Methotrexate, Hydroxychloroquine",Ibuprofen 400mg three times daily,NSAID / DMARD
+Gastroenteritis,"Oral rehydration salts, Loperamide, Zinc",ORS after every loose stool,Rehydration
+Tuberculosis,"Rifampicin, Isoniazid, Pyrazinamide, Ethambutol",RIPE therapy as prescribed,Antibiotic
